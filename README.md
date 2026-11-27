@@ -3,6 +3,8 @@
 A bar widget for [Porch Mail](https://porch.email) in the Omarchy bar. The envelope icon shows
 how much new mail you have, and clicking it opens a panel with what needs your attention.
 
+![Porch Mail panel in the Omarchy bar](preview.png)
+
 - **Bar icon**: the number of new emails in your Inbox. It turns your theme's alert colour
   when important mail arrives.
 - **Panel**:
