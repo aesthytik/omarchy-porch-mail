@@ -61,6 +61,15 @@ omarchy bar move io.github.aesthytik.porch-mail --section right --index 0
 
 If you edit `Panel.qml`, run `omarchy restart shell` to load the change.
 
+## Remove
+
+```bash
+omarchy plugin remove io.github.aesthytik.porch-mail
+```
+
+This removes the widget from the bar and deletes its folder. The plugin writes no other
+files and never changes your Porch Mail data or settings.
+
 ## Licence
 
 MIT
