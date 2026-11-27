@@ -1,0 +1,33 @@
+{
+  "title": "Porch Mail",
+  "newMail": {
+    "one": "%1 new",
+    "other": "%1 new"
+  },
+  "waiting": {
+    "one": "%1 waiting at the Gate",
+    "other": "%1 waiting at the Gate"
+  },
+  "allCaughtUp": "All caught up",
+  "inbox": "Inbox",
+  "gate": "At the Gate",
+  "queue": "Reply Queue",
+  "otherBoxes": "New: Newsletters %1 · Updates %2 · Gate senders %3 · Awaiting reply %4",
+  "noNew": "No new mail",
+  "gateEmpty": "Nobody waiting",
+  "queueEmpty": "Nothing to reply to",
+  "senderWaiting": {
+    "one": "%1 message",
+    "other": "%1 messages"
+  },
+  "suggests": "AI: %1",
+  "mayNotBe": "may not be who it says",
+  "offline": "Porch Mail isn't running",
+  "offlineHelp": "Open Porch Mail; this uses the app's own session, so no setup is needed.",
+  "openApp": "Open Porch Mail",
+  "refresh": "Refresh",
+  "checking": "Checking…",
+  "hint": "Click an email to open it in Porch · R refresh · O open app",
+  "important": "Important",
+  "importantTag": "Important"
+}

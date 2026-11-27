@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.aesthytik.porch-mail",
+  "name": "Porch Mail",
+  "version": "1.0.0",
+  "author": "aesthytik",
+  "license": "MIT",
+  "description": "New mail, senders waiting at the Gate, and the Reply Queue from Porch Mail in the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Panel.qml" },
+  "barWidget": {
+    "displayName": "Porch Mail",
+    "description": "Unread count in the bar; click for new mail, the Gate, and the Reply Queue.",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": { "refreshIntervalSec": 60 },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Refresh interval (seconds)",
+        "min": 15,
+        "max": 3600,
+        "step": 5,
+        "defaultValue": 60
+      }
+    ]
+  }
+}
